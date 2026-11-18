@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "canvas": {
     "width_in": 4.095,
     "height_in": 3.07,
@@ -12,6 +12,9 @@
       "bottom": 0.16994,
       "top": 0.97014
     }
+  },
+  "export": {
+    "raster_dpi": 1200
   },
   "text": {
     "font_family": "Arial",
