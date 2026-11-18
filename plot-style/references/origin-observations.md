@@ -1,0 +1,19 @@
+# Origin style observations
+
+Version 0.1 uses 42 standalone graph windows across nine Origin project copies. Revisions can share templates and settings, so the counts describe the supplied material. Worksheet sparklines and other embedded miniatures were excluded.
+
+| Setting | What the samples show | How to reuse it |
+| --- | --- | --- |
+| Canvas and margins | 37/42 graphs store 2457 × 1842 page dots at 600 dots per inch, or 4.095 × 3.070 in. The 19 single-layer graphs on this canvas all use the same plot box. It starts 17.700% from the left and 2.986% from the top and spans 80.020% of each canvas dimension. | Use the exact aspect ratio and plot-box fractions of the selected profile. The stored page resolution converts dots to physical size. Export resolution follows the requested format. |
+| Text | Arial regular dominates SVG axis titles and tick labels. The first layer stores 11 pt axis titles and tick labels in 40/42 graphs. The two remaining graphs use 14 pt. | Use 11 pt at the standard final size. Keep normal weight, black labels, and proper units and symbols. Use the 14 pt variant when a larger axis treatment is requested. |
+| Axis titles and spacing | Dimensioned titles typically use an italic quantity symbol, a spaced slash, and an upright unit. Representative electrochemistry and amplitude figures have about 6.0 pt and 5.3 pt of visible axis-to-number separation on X and Y. The corresponding title-to-number gaps are about 10.1 pt and 4.3–4.8 pt. | Use the spacing targets as visible glyph gaps at final size. Short horizontal titles and a rotated Y title leave room to match these gaps while keeping the original canvas and plot box. |
+| Axes and ticks | The first layer uses 1 pt axis lines in 40/42 graphs. Major ticks are 3 pt. Minor ticks render at roughly half the length of major ticks. Most ticks point out. Three first layers have inward ticks on both axes, and another removes ticks. All extracted X and Y layers have regular grids off. | Start with bottom and left black spines, 3 pt major and approximately 1.5 pt minor ticks outward, and no grid. Use inward ticks, a full frame, or sparse ticks when the requested format or chart geometry calls for it. |
+| Data lines | 98/109 line objects report 1.2 pt. The others report 1.0 or 1.5 pt. Solid strokes recur across the sample. | Apply this only to elements already drawn as data lines. |
+| Markers | One scatter graph stores circular markers at 5 pt. | Treat 5 pt circles as an observed option when the figure calls for points. Adjust for density and marker meaning. |
+| Legend | The four visible built-in legends store 10 pt text and no box. Observed placement includes an upper corner inside the plot. | Use a frameless legend only as needed. The open corner can differ by figure. |
+| Palettes | The blue/orange and four-color orders are confirmed by Origin values and SVG legend swatches. The five warm colors follow the stored line colors of repeated stacked figures. | Use those exact colors when the palette is appropriate. Multiple series orders appear across projects. |
+| Multi-panel and reference lines | Some graphs use stacked layers with a shared X axis. Others use insets or a square plot box. Where visible, reference lines use light gray dashed strokes. | Align stacked panels and carry the X labels on the bottom panel. Apply reference-line styling only for a meaningful reference value. |
+
+The white page is a practical export default. The SVGs used for comparison can have a transparent page. Reference SVGs confirm typography, axes and visible legend swatches. Plot colors and widths also come from the stored plot properties because the batch SVG exporter did not include most data paths. The preview uses new synthetic data.
+
+The samples establish no general rules for error bars, panel lettering, standalone title size, or export DPI. Use project conventions or explicit user settings for these elements.
